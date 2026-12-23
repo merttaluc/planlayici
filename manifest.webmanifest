@@ -1,0 +1,17 @@
+{
+  "name": "Planlayıcı",
+  "short_name": "Planlayıcı",
+  "description": "İnternetsiz çalışan yıllık, aylık, haftalık ve günlük planlayıcı.",
+  "lang": "tr",
+  "start_url": "./#/",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#EEE8F8",
+  "theme_color": "#EEE8F8",
+  "icons": [
+    { "src": "ikon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "ikon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "ikon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
